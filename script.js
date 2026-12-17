@@ -368,14 +368,14 @@
       name: 'Keluarga Besar Mempelai',
       status: 'Hadir',
       message:
-        'Barakallahu lakuma wa baraka ‘alaikuma wa jama’a bainakuma fi khair. Semoga Dewi & Taufiq menjadi keluarga sakinah, mawaddah, warahmah.',
+        'Barakallahu lakuma wa baraka ‘alaikuma wa jama’a bainakuma fi khair. Semoga Adel & Adi menjadi keluarga sakinah, mawaddah, warahmah.',
       time: 'Baru saja',
     },
     {
       name: 'Sahabat & Kerabat',
       status: 'Hadir',
       message:
-        'Selamat menempuh hidup baru Dewi & Taufiq! Semoga lancar hingga hari H dan langgeng sampai surga.',
+        'Selamat menempuh hidup baru Adel & Adi! Semoga lancar hingga hari H dan langgeng sampai surga.',
       time: 'Hari ini',
     },
   ];
